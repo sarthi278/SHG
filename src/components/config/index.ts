@@ -1,5 +1,6 @@
 // API Configuration
-export const API_URL = 'http://localhost:5000';
+// Default API host used by some components — set to deployed backend
+export const API_URL = 'https://shg-kteh.onrender.com';
 
 // Other configuration constants can be added here
 export const APP_NAME = 'Billing Portal';
